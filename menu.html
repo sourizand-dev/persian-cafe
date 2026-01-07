@@ -1,0 +1,4066 @@
+<html lang="fa" dir="rtl">
+	<head>
+		<title>کافه داما</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<link rel="manifest" href="manifest.json">
+	
+		<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+	
+		<!-- کتابخانه‌های خارجی CSS -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+	
+		<!-- استایل‌های افزونه‌ها -->
+		<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+		<link rel="stylesheet" href="css/ionicons.min.css">
+		<link rel="stylesheet" href="css/flaticon.css">
+		<link rel="stylesheet" href="css/icomoon.css">
+		<link rel="stylesheet" href="css/animate.css">
+		<link rel="stylesheet" href="css/owl.carousel.min.css">
+		<link rel="stylesheet" href="css/owl.theme.default.min.css">
+		<link rel="stylesheet" href="css/magnific-popup.css">
+		<link rel="stylesheet" href="css/bootstrap-datepicker.css">
+		<link rel="stylesheet" href="css/jquery.timepicker.css">
+		<link rel="stylesheet" href="css/aos.css">
+	
+		<!-- فایل اصلی CSS -->
+		<link rel="stylesheet" href="css/style.css">
+	
+		<!-- استایل‌های داخلی -->
+		<style>
+			/* تغییر رنگ زمینه و متن داخل فیلدها */
+			.form-control {
+				background-color: #f1e7d8 !important;  /* رنگ پس‌زمینه */
+				border-color: #c49b63 !important;  /* رنگ حاشیه */
+				color: #2e1501 !important; /* رنگ متن */
+			}
+		
+			/* تغییر رنگ placeholder */
+			.form-control::placeholder {
+				color: #2e1501 !important;  /* رنگ placeholder */
+			}
+		
+			/* وقتی فیلد فوکوس می‌شود */
+			.form-control:focus {
+				border-color: #fd7e14;  /* رنگ مرز در حالت فوکوس */
+				box-shadow: 0 0 5px rgba(253, 126, 20, 0.6);  /* سایه برای فوکوس */
+			}
+		
+			/* وقتی فیلد در حال تایپ است */
+			textarea.form-control,
+			input.form-control {
+				color: #2e1501 !important;  /* رنگ متن در زمان تایپ */
+			}
+		
+			/* تغییر رنگ بدنه مدال */
+			.modal-body {
+				background-color: #c49b63 !important;
+				color: #2e1501;  /* رنگ متن در بدنه مدال */
+			}
+		
+			/* تنظیمات دکمه‌ها */
+			.btn-secondary {
+				border-radius: 5px;
+			}
+		</style>
+	</head>
+  <body style="font-family: dama;">
+	
+	<section class="ftco-menu mb-5 pb-5" >  
+		<div class="div3">
+			<a class="buttonbb" data-bs-toggle="modal" data-bs-target="#staticBackdrop" style="font-family: dama; color: #4b2c02"> لطفا نظر خود را بنویسید </a>
+			<div id="installContainer">
+			<a class="buttonbb" id="butInstall" style="font-family: dama; color: #a34900;"> نصب اپلیکیشن</a>
+			</div>
+			<a class="buttonbb" href="index.html" style="font-family: dama;"> لطفا از سایت کافه دیدن کنید </a>
+		</div>
+
+		  <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+			<div class="modal-dialog modal-dialog-centered">
+			  <div class="modal-content">
+				<div class="modal-header">
+				  <h5 class="modal-title" id="staticBackdropLabel"style=" font-family: dama; color: #fd7e14; "> نظر شما درباره ما  </h5>
+				</div>
+				<div class="modal-body">	 
+					<form id="commentForm" method="POST" action="save_comment.php">
+						<div class="mb-3">
+							<input type="text" class="form-control" id="name" name="name" placeholder="  نام شما؟  " required>
+						</div>
+						<div class="mb-3">
+							<textarea class="form-control" id="comment" name="comment" rows="4" placeholder="  نظر خود را بنویسید...  " required></textarea>
+						</div>
+						<button type="submit" class="btn btn-primary" style="color: #fd7e14; border:1px solid #fd7e14; border-radius: 6px; background-color: #f1e7d8 ;">ارسال</button>
+					</form>	
+				</div>
+				<div class="modal-footer">
+				  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>
+				  <a href="view_comments.php" class="btn btn-primary" style="border-radius: 5px;">دیدن نظرات</a>
+				</div>
+			  </div>
+			</div>
+		  </div>
+	
+    		<div class="row d-md-flex"  >
+	    		<div class="col-lg-12 ftco-animate p-md-5" >
+		    		<div class="row" >
+		          <div class="col-md-12 nav-link-wrap mb-5" >
+		            <div class="nav ftco-animate nav-pills justify-content-center" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+
+		              <a class="nav-link "   href="#ghahve">قهوه / قهوه دمی</a>
+					  <a class="nav-link "  href="#chaii">چای/دمنوش </a>
+		              <a class="nav-link"  href="#esmoti">آبمیوه/شربت</a>
+					  <a class="nav-link"  href="#esmoti">اسموتی//ماکتل</a>
+					  <a class="nav-link "  href="#chaii">شیک/بستنی </a>
+					  <a class="nav-link "  href="#noshidani">نوشیدنی گرم </a>
+					  <a class="nav-link "  href="#noshidani">نوشیدنی سرد </a>
+					  <a class="nav-link"  href="#keik">کیک</a>
+
+					  <a class="nav-link" href="#pish-ghaza"> صبحانه</a>
+		              <a class="nav-link" href="#pish-ghaza">پیش غذا</a>
+					  <a class="nav-link " href="#pizaa">پیتزا/ ساندویچ </a>
+		              <a class="nav-link"  href="#berger">برگر/ پاستا</a>
+		              <a class="nav-link"  href="#boshghab">بشقاب/استرامبولی</a>
+		            </div>
+		          </div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+<section id="ghahve">
+	<div class="ftco-section" >
+    	<div class="container" >
+        <div class="row">
+        	<div class="col-md-6 mb-5 pb-3" >
+        		<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> قهوه</h3>
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/images17.jfif);"  ></div>
+        			<div class="desc pl-3">
+						<span> 69000 </span>	
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> اسپرسو </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p></p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal"  aria-labelledby="exampleModalLabel" aria-hidden="true">
+					<div class="modal-dialog">
+					<div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/images17.jfif">
+							اسپرسو  / 69000 
+						</div>
+						<div class="modal-footer">
+						<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					</div>
+					</div>
+				</div>
+
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/makiyato.jpg);"></div>
+        			<div class="desc pl-3">
+						<span> 73000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> اسپرسو ماکیاتو  </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal2"  aria-labelledby="exampleModal2Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/makiyato.jpg">
+							اسپرسو ماکیاتو  / 73000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+				
+        		<div class="pricing-entry d-flex ftco-animate" >
+        			<div class="img" style="background-image: url(images/amerikano.jpg);"></div>
+        			<div class="desc pl-3">
+						<span> 73000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal3">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  آمریکانو     </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal3"  aria-labelledby="exampleModal3Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/amerikano.jpg">
+							 آمریکانو  / 73000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+				
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/turk.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 69000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal4">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  ترک</span>  
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal4"  aria-labelledby="exampleModal4Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/turk.jpg">
+						ترک / 69000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/kordatoo.webp);"></div>
+					<div class="desc pl-3">
+						<span> 76000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal5">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">   کورتادو   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal5"  aria-labelledby="exampleModal5Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/kordatoo.webp">
+							کورتادو / 76000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+				
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/kapochino.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 79000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal6">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  کاپوچینو    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal6"  aria-labelledby="exampleModal6Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/kapochino.jpg">
+							کاپوچینو / 79000    
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/kapochino.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 86000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal7">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">   کاپوچینو طعم دار</span>  
+	        			</div>
+	        			<div class="d-block">
+	        				<p>   زنجبیل / فندق / دارچین / عسل / کارامل / بادام / وانیل / آیریش </p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal7"  aria-labelledby="exampleModal7Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/kapochino.jpg">
+							کاپوچینو طعم دار /  86000   
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/kapochino.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 88000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal8">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  داماچینو    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal8"  aria-labelledby="exampleModal8Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/kapochino.jpg">
+							داماچینو / 88000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/karamelmak.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 86000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal9">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  کارامل ماکیاتو    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal9"  aria-labelledby="exampleModal9Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/karamelmak.jpg">
+						کارامل ماکیاتو  / 86000  
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/lateh.webp);"></div>
+					<div class="desc pl-3">
+						<span> 79000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal10">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  لاته    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal10"  aria-labelledby="exampleModal10Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/lateh.webp">
+						لاته / 79000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/lateh.webp);"></div>
+					<div class="desc pl-3">
+						<span> 86000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal11">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">   لاته طعم دار</span>  
+	        			</div>
+	        			<div class="d-block">
+	        				<p>   زنجبیل / فندق / دارچین / عسل / کارامل / بادام / وانیل / آیریش </p>
+	        			</div>
+        			</div>
+        		</div>
+
+
+				<div class="modal fade" id="exampleModal11"  aria-labelledby="exampleModal11Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/lateh.webp">
+						لاته طعم دار / 86000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/mokaa.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 86000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal12">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  موکا    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal12"  aria-labelledby="exampleModal12Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/mokaa.jpg">
+						موکا / 86000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/felattw.webp);"></div>
+					<div class="desc pl-3">
+						<span> 79000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal13">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  فلت وایت    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal13"  aria-labelledby="exampleModal13Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/felattw.webp">
+							فلت وایت / 79000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+        	</div>
+
+        	<div class="col-md-6 mb-5 pb-3">
+        		<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> قهوه دمی</h3>
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/komexxx.webp);"></div>
+        			<div class="desc pl-3">
+						<span> 95000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal16">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  کمکس   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal16"  aria-labelledby="exampleModal16Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/komexxx.webp">
+						کمکس / 95000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/V60.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 95000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal17">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> V60   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>  ...  </p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal17"  aria-labelledby="exampleModal17Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/V60.jpg">
+					v60 / 95000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/press.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 95000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal18">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> فرچ پرس   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal18"  aria-labelledby="exampleModal18Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/press.jpg">
+							فرچ پرس  / 95000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/eiroo.jfif);"></div>
+					<div class="desc pl-3">
+						<span> 90000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal19">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">ایرو پرس  </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal19"  aria-labelledby="exampleModal19Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/eiroo.jfif">
+							ایرو پرس  / 90000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+			</div>
+			</section>
+
+        
+			
+<section id="chaii">
+	<div class="ftco-section" >     	
+    	<div class="container" >
+        <div class="row">
+        	<div class="col-md-6 mb-5 pb-3" >
+        		<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> جای و دمنوش</h3>
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/chaii.jfif);"></div>
+        			<div class="desc pl-3">
+						<span>55000 / 50000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal20">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> چای سیاه / دارچین / هل</span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>				
+				<div class="modal fade" id="exampleModal20"  aria-labelledby="exampleModal20Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/chaii.jfif">
+							چای سیاه/دارچین/هل/ 50000 / 55000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/chaiisabz.jpg);"></div>
+
+        			<div class="desc pl-3">
+						<span> 65000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal21">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">چای سبز و نعنا  </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal21"  aria-labelledby="exampleModal21Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/chaiisabz.jpg">
+							65000 / چای سبز و نعنا 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+				
+        		<div class="pricing-entry d-flex ftco-animate" >
+        			<div class="img" style="background-image: url(images/torsh.webp);"></div>
+        			<div class="desc pl-3">
+						<span> 75000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal22">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">چای ترش و بهار نارنج   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal22"  aria-labelledby="exampleModal22Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/torsh.webp">
+							75000 / چای ترش و بهار نارنج 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+				
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/chaiidama-1.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 78000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal23">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">   چای داما   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal23"  aria-labelledby="exampleModal23Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/chaiidama-1.jpg">
+							چای داما  / 78000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/marakeshi.webp);"></div>
+					<div class="desc pl-3">
+						<span>78000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal24">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">   چای مراکشی   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> دارچین / نعنا / چای سبز / عسل</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal24"  aria-labelledby="exampleModal24Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/marakeshi.webp">
+							چای مراکشی / 78000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/mivee.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 80000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal25">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  میوه ای    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal25"  aria-labelledby="exampleModal25Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/mivee.jpg">
+							میوه ای / 80000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/heell.jfif);"></div>
+					<div class="desc pl-3">
+						<span> 75000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal26">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  به و هل</span>  
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal26"  aria-labelledby="exampleModal26Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/heell.jfif">
+							 به و هل / 75000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/salamat.jfif);"></div>
+					<div class="desc pl-3">
+						<span> 80000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal27">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  سلامت    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>  لیمو / زنجبیل / نعنا / عسل / پرتقال/ آویشن/ دارچین</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal27"  aria-labelledby="exampleModal27Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/salamat.jfif">
+							سلامت / 80000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/fortttt.jfif);"></div>
+					<div class="desc pl-3">
+						<span> 80000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal28">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  کام فورت    </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>  گل گاوزبان / سنبل الطیب / لیمو</p>
+	        			</div>
+        			</div>
+        		</div>
+        	</div>			
+			<div class="modal fade" id="exampleModal28"  aria-labelledby="exampleModal28Label" aria-hidden="true">
+				<div class="modal-dialog">
+				  <div class="modal-content">
+					
+					<div class="modal-body">
+						<img class="flex-shrink-0 img-fluid rounded"  src="images/fortttt.jfif">
+						 کام فورت / 80000 
+					</div>
+					<div class="modal-footer">
+					  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+					</div>
+				  </div>
+				</div>
+			  </div>
+
+        	<div class="col-md-6 mb-5 pb-3">
+        		<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> شیک و بستنی</h3>
+        		<div class="pricing-entry d-flex ftco-animate">
+
+        			<div class="img" style="background-image: url(images/badam.webp);"></div>
+        			<div class="desc pl-3">
+						<span>125000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal29">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  بادام زمینی   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>  ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal29"  aria-labelledby="exampleModal29Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/badam.webp">
+							بادام زمینی / 125000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/notellaa.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 135000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal30">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class="">  نوتلا موز  </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>... </p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal30"  aria-labelledby="exampleModal30Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/notellaa.jpg">
+							نوتلا موز / 135000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/shvanili.jfif);"></div>
+					<div class="desc pl-3">
+						<span> 115000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal31">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> وانیل   </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>				
+				<div class="modal fade" id="exampleModal31"  aria-labelledby="exampleModal31Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/shvanili.jfif">
+							وانیل / 115000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+
+        		<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/cokiiii.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 125000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal32">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> شکلات کوکی  </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal32"  aria-labelledby="exampleModal32Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/cokiiii.jpg">
+							شکلات کوکی / 125000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/lotoos.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 125000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal33">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> لوتوس </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p> ...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal33"  aria-labelledby="exampleModal33Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/lotoos.jpg">
+							لوتوس / 125000
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/cherii.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 135000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal34">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> چری </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>				
+				<div class="modal fade" id="exampleModal34"  aria-labelledby="exampleModal34Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/cherii.jpg">
+							 چری / 135000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/havaiiiiii.webp);"></div>
+					<div class="desc pl-3">
+						<span> 135000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal35">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> هاوایی </span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>
+				<div class="modal fade" id="exampleModal35"  aria-labelledby="exampleModal35Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/havaiiiiii.webp">
+							هاوایی / 135000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+
+				<div class="pricing-entry d-flex ftco-animate">
+        			<div class="img" style="background-image: url(images/karamell.jpg);"></div>
+					<div class="desc pl-3">
+						<span> 135000 </span>
+						<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal36">
+							<i style="font-size:24px" class="fa">&#xf0f4;</i>
+						  </button>
+	        			<div class="d-flex text align-items-center">	        				
+	        				<span class=""> کارامل قهوه</span>
+	        			</div>
+	        			<div class="d-block">
+	        				<p>...</p>
+	        			</div>
+        			</div>
+        		</div>				
+				<div class="modal fade" id="exampleModal36"  aria-labelledby="exampleModal36Label" aria-hidden="true">
+					<div class="modal-dialog">
+					  <div class="modal-content">
+						
+						<div class="modal-body">
+							<img class="flex-shrink-0 img-fluid rounded"  src="images/karamell.jpg">
+							 کارامل قهوه/ 135000 
+						</div>
+						<div class="modal-footer">
+						  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+						</div>
+					  </div>
+					</div>
+				  </div>
+        	</div>
+			</section>
+			<section id="esmoti">
+				<div class="ftco-section" >			
+				<div class="container" >
+				<div class="row">
+					<div class="col-md-6 mb-5 pb-3" >
+						<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> اسموتی / ماکتل</h3>
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/arghavan.jpg);"></div>
+							<div class="desc pl-3">
+								<span> 88000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal37">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class=""> ارغوان </span>
+								</div>
+								<div class="d-block">
+									<p> توت فرنگی / موز / سیب</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal37"  aria-labelledby="exampleModal37Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/arghavan.jpg">
+									 ارغوان / 88000 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/javaneh.jfif);"></div>
+
+							<div class="desc pl-3">
+								<span> 85000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal38">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class=""> جوانه </span>
+								</div>
+								<div class="d-block">
+									<p>کیوی / سیب / نعنا / آلوئه‌ورا / لیمو</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal38"  aria-labelledby="exampleModal38Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/javaneh.jfif">
+									 جوانه / 85000
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+						
+						<div class="pricing-entry d-flex ftco-animate" >
+							<div class="img" style="background-image: url(images/jazireh.webp);"></div>
+							<div class="desc pl-3">
+								<span> 92000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal39">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class=""> جزیره    </span>
+								</div>
+								<div class="d-block">
+									<p> انبه / آناناس / نارگیل / موز / بلوکاراسائو</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal39"  aria-labelledby="exampleModal39Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/jazireh.webp">
+									جزیره  / 92000 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+						
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/cheriberii.jpeg);"></div>
+							<div class="desc pl-3">
+								<span> 92000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal40">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">  چری بری    </span>
+								</div>
+								<div class="d-block">
+									<p>توت فرنگی / آلبالو / خامه / رز بری</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal40"  aria-labelledby="exampleModal40Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/cheriberii.jpeg">
+									 چری بری / 92000
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/hendonehnana.webp);"></div>
+							<div class="desc pl-3">
+								<span> 85000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal41">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">   هندوانه نعنا   </span>
+								</div>
+								<div class="d-block">
+									<p> ...</p>
+								</div>
+							</div>
+						</div>						
+						<div class="modal fade" id="exampleModal41"  aria-labelledby="exampleModal41Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/hendonehnana.webp">
+									هندوانه نعنا / 85000
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/dish-8.jpg);"></div>
+							<div class="desc pl-3">
+								<span>ماکتیل</span>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">ماکتیل </span>
+								</div>
+								<div class="d-block">
+									<p> </p>
+								</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/mohitook.webp);"></div>
+							<div class="desc pl-3">
+								<span> 86000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal42">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">موهیتو کوبایی </span>
+								</div>
+								<div class="d-block">
+									<p> </p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal42"  aria-labelledby="exampleModal42Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/mohitook.webp">
+								86000 /موهیتو کوبایی 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/redmohitoo.jpg);"></div>
+							<div class="desc pl-3">
+								<span> 88000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal43">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">رد موهیتو </span>
+								</div>
+								<div class="d-block">
+									<p> </p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal43"  aria-labelledby="exampleModal43Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/redmohitoo.jpg">
+									88000 /رد موهیتو 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/limoonad.jfif);"></div>
+							<div class="desc pl-3">
+								<span> 84000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal44">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">لیموناد کلاسیک </span>
+								</div>
+								<div class="d-block">
+									<p> </p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal44"  aria-labelledby="exampleModal44Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/limoonad.jfif">
+									84000 /لیموناد کلاسیک 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/blusun.jpeg);"></div>
+							<div class="desc pl-3">
+								<span> 94000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal45">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">بلوسان </span>
+								</div>
+								<div class="d-block">
+									<p>  بلوکاراسائو / سیب/ لیمو / آلوئه‌ورا / سودا</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal45"  aria-labelledby="exampleModal45Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/blusun.jpeg">
+									94000 /بلوسان 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/royalldama.webp);"></div>
+							<div class="desc pl-3">
+								<span> 94000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal46">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">رویال داما  </span>
+								</div>
+								<div class="d-block">
+									<p>توت فرنگی / گراناداین / آلوئه‌ورا / پنیرک / سودا </p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal46"  aria-labelledby="exampleModal46Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/royalldama.webp">
+									94000 / رویال داما 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/losifer.jfif);"></div>
+							<div class="desc pl-3">
+								<span> 98000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal47">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">لوسیفر  </span>
+								</div>
+								<div class="d-block">
+									<p> فلفل چیلی / رز بری / کرن بری / لیمو / آلبالو / سودا</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal47"  aria-labelledby="exampleModal47Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/losifer.jfif">
+									98000 / لوسیفر 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/sakora.jfif);"></div>
+							<div class="desc pl-3">
+								<span> 102000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal48">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">ساکورا  </span>
+								</div>
+								<div class="d-block">
+									<p>لوندر / کاکتوس / آلوئه‌ورا / چای ترش / سودا </p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal48"  aria-labelledby="exampleModal48Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/sakora.jfif">
+									102000 / ساکورا 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/jentelmen.jpg);"></div>
+							<div class="desc pl-3">
+								<span> 105000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal49">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">جنتلمن  </span>
+								</div>
+								<div class="d-block">
+									<p> بلوکاراسائو / کرن بری / لیمو / سیب / آناناس / سودا</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal49"  aria-labelledby="exampleModal49Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/jentelmen.jpg">
+									105000 / جنتلمن 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/pangh.jpg);"></div>
+							<div class="desc pl-3">
+								<span> 105000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal50">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">رد پانچ  </span>
+								</div>
+								<div class="d-block">
+									<p> رز بری / انار لیمو / تمبر هندی / سودا</p>
+								</div>
+							</div>
+						</div>					
+						<div class="modal fade" id="exampleModal50"  aria-labelledby="exampleModal50Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/pangh.jpg">
+									105000 / رد پانچ 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/blackk.jfif);"></div>
+							<div class="desc pl-3">
+								<span> 105000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal51">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class="">بلک اسکای  </span>
+								</div>
+								<div class="d-block">
+									<p> بلوکاراسائو / آلوئه‌ورا / سیب / پیناکولادا / سودا
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal51"  aria-labelledby="exampleModal51Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/blackk.jfif">
+									105000 / بلک اسکای 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+					</div>
+
+
+					<div class="col-md-6 mb-5 pb-3">
+						<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> آبمیوه / شربت</h3>
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/bahareh.jpg);"></div>
+							<div class="desc pl-3">
+								<span> 80000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal52">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class=""> بهاره  </span>
+								</div>
+								<div class="d-block">
+									<p>  بیدمشک / بهار نارنج / تخم شربتی</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal52"  aria-labelledby="exampleModal52Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/bahareh.jpg">
+									بهاره / 80000 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/tabestane.jfif);"></div>
+							<div class="desc pl-3">
+								<span> 80000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal53">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class=""> تابستانه   </span>
+								</div>
+								<div class="d-block">
+									<p>    خیار / سکنجبین / لیمو / نعنا  </p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal53"  aria-labelledby="exampleModal53Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/tabestane.jfif">
+									تابستانه  / 80000 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/paiiz.jpg);"></div>
+							<div class="desc pl-3">
+								<span> 88000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal54">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class=""> پاییزه   </span>
+								</div>
+								<div class="d-block">
+									<p> گل گاوزبان / لیمو  /  آلوئه‌ورا /  بیدمشک / تخم شربتی</p>
+								</div>
+							</div>
+						</div>
+						<div class="modal fade" id="exampleModal54"  aria-labelledby="exampleModal54Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/paiiz.jpg">
+									پاییزه   / 88000
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+
+
+						<div class="pricing-entry d-flex ftco-animate">
+							<div class="img" style="background-image: url(images/zaferan.jpg);"></div>
+							<div class="desc pl-3">
+								<span> 88000 </span>
+								<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal55">
+									<i style="font-size:24px" class="fa">&#xf0f4;</i>
+								</button>
+								<div class="d-flex text align-items-center">	        				
+									<span class=""> زعفران / بهار نارنج / خاک شیر / گل سرخ  </span>
+								</div>
+								<div class="d-block">
+									<p> ...</p>
+								</div>
+							</div>
+						</div>						
+						<div class="modal fade" id="exampleModal55"  aria-labelledby="exampleModal55Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/zaferan.jpg">
+									زعفران   / 88000 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>						
+					</div>
+				</section>
+
+				<section id="noshidani" >
+					<div class="ftco-section" >
+					<div class="container" >
+					<div class="row">
+						<div class="col-md-6 mb-5 pb-3" >
+							<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;">نوشیدنی گرم </h3>
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/kerak.webp);"></div>
+								<div class="desc pl-3">
+									<span> 75000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal56">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">چای کرک </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal56"  aria-labelledby="exampleModal56Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/kerak.webp">
+										75000 / چای کرک 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/masala.jpg);"></div>
+
+								<div class="desc pl-3">
+									<span> 75000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal57">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class=""> ماسالا </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal57"  aria-labelledby="exampleModal57Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">
+									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/masala.jpg">
+										75000 / ماسالا 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							
+							<div class="pricing-entry d-flex ftco-animate" >
+								<div class="img" style="background-image: url(images/hotchaklet.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 75000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal58">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">هات چاکلت    </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>							
+							<div class="modal fade" id="exampleModal58"  aria-labelledby="exampleModal58Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/hotchaklet.jfif">
+										75000 / هات چاکلت 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>							
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/hatfandogh.webp);"></div>
+								<div class="desc pl-3">
+									<span> 82000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal59">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">  هات چاکلت فندقی    </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+
+
+							<div class="modal fade" id="exampleModal59"  aria-labelledby="exampleModal59Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/hatfandogh.webp">
+										هات چاکلت فندقی / 82000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/coco.jpg);"></div>
+								<div class="desc pl-3">
+									<span> 82000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal60">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">  کوکو چاکلت</span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal60"  aria-labelledby="exampleModal60Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/coco.jpg">
+										کوکو چاکلت / 82000  
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/pinat.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 82000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal61">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">   پینات چاکلت   </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal61"  aria-labelledby="exampleModal61Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/pinat.jfif">
+										پینات چاکلت / 82000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/chakletbast.webp);"></div>
+								<div class="desc pl-3">
+									<span> 78000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal62">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">   شکلات داغ و بستنی  </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal62"  aria-labelledby="exampleModal62Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">								
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/chakletbast.webp">
+										شکلات داغ و بستنی / 78000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/shiirr.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 65000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal63">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">  شیر طعم دار    </span>
+									</div>
+									<div class="d-block">
+										<p> ...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal63"  aria-labelledby="exampleModal63Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/shiirr.jfif">
+										شیر طعم دار/ 65000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+
+						</div>
+						<div class="col-md-6 mb-5 pb-3">
+							<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> نوشیدنی سرد</h3>
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/iceamerik.webp);"></div>
+								<div class="desc pl-3">
+									<span> 73000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal64">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">  آیس آمریکانو   </span>
+									</div>
+									<div class="d-block">
+										<p> ...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal64"  aria-labelledby="exampleModal64Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/iceamerik.webp">
+										آیس آمریکانو/ 73000
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/icechaklet.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 82000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal65">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class=""> آیس چاکلت   </span>
+									</div>
+									<div class="d-block">
+										<p> ...  </p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal65"  aria-labelledby="exampleModal65Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">								
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/icechaklet.jfif">
+										آیس چاکلت / 82000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/icelate.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 79000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal66">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">  آیس لاته   </span>
+									</div>
+									<div class="d-block">
+										<p> ...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal66"  aria-labelledby="exampleModal66Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/icelate.jfif">
+										آیس لاته / 79000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/icelate.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 86000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal67">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class=""> آیس لاته طعم دار  </span>
+									</div>
+									<div class="d-block">
+										<p>زنجبیل / فندق / دارچین / عسل / کارامل / بادام / وانیل / آیریش</p>
+									</div>
+								</div>
+							</div>
+
+
+							<div class="modal fade" id="exampleModal67"  aria-labelledby="exampleModal67Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/icelate.jfif">
+										آیس لاته طعم دار/ 86000
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/icelate.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 86000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal68">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class=""> آیس کوکو لاته  </span>
+									</div>
+									<div class="d-block">
+										<p> ...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal68"  aria-labelledby="exampleModal68Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/icelate.jfif">
+										آیس کوکو لاته / 86000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/icemoka.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 86000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal69">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">  آیس موکا </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal69"  aria-labelledby="exampleModal69Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/icemoka.jfif">
+										آیس موکا  / 86000
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/ferapachino.webp);"></div>
+								<div class="desc pl-3">
+									<span> 93000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal70">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class=""> فراپاچینو </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal70"  aria-labelledby="exampleModal70Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/ferapachino.webp">
+										93000 / فراپاچینو 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/ferapachino.webp);"></div>
+								<div class="desc pl-3">
+									<span>  99000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal71">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class="">فراپاچینو طعم دار </span>
+									</div>
+									<div class="d-block">
+										<p>زنجبیل / فندق / دارچین / عسل / کارامل / بادام / وانیل / آیریش</p>
+									</div>
+								</div>
+							</div>
+
+
+							<div class="modal fade" id="exampleModal71"  aria-labelledby="exampleModal71Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/ferapachino.webp">
+										99000 / فراپاچینو طعم دار 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/tonika.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 75000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal72">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class=""> تونیک اسپرسو </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>							
+							<div class="modal fade" id="exampleModal72"  aria-labelledby="exampleModal72Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/tonika.jfif">
+										تونیک اسپرسو / 75000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+
+							<div class="pricing-entry d-flex ftco-animate">
+								<div class="img" style="background-image: url(images/afogato.jfif);"></div>
+								<div class="desc pl-3">
+									<span> 78000 </span>
+									<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal73">
+										<i style="font-size:24px" class="fa">&#xf0f4;</i>
+									</button>
+									<div class="d-flex text align-items-center">	        				
+										<span class=""> آفوگاتو </span>
+									</div>
+									<div class="d-block">
+										<p>...</p>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal73"  aria-labelledby="exampleModal73Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/afogato.jfif">
+										آفوگاتو / 78000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>
+						</div>
+					</section>
+
+					<section id="keik" >
+						<div class="ftco-section" >					
+						<div class="container" >
+						<div class="row">
+
+						
+
+							<div class="col-md-6 mb-5 pb-3" >
+								<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;">کیک </h3>								
+								<div class="pricing-entry d-flex ftco-animate">
+									<div class="img" style="background-image: url(images/keikrooz.jpg);"></div>			
+									<div class="desc pl-3">
+										<span>... </span>
+										<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal74">
+											<i style="font-size:24px" class="fa">&#xf0f4;</i>
+										</button>
+										<div class="d-flex text align-items-center">	        				
+											<span class=""> کیک روز</span>
+										</div>
+										<div class="d-block">
+											<p>لطفا از میزبان سوال کنید</p>
+										</div>
+									</div>
+								</div>								
+						<div class="modal fade" id="exampleModal74"  aria-labelledby="exampleModal74Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">
+								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/keikrooz.jpg">
+									کیک روز/ لطفا از میزبان سوال کنید
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+					
+								<div class="pricing-entry d-flex ftco-animate">
+									<div class="img" style="background-image: url(images/vafell.jfif);"></div>					
+									<div class="desc pl-3">
+										<span> 110000 </span>
+										<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal75">
+											<i style="font-size:24px" class="fa">&#xf0f4;</i>
+										</button>
+										<div class="d-flex text align-items-center">	        				
+											<span class=""> وافل ساده  </span>
+										</div>
+										<div class="d-block">
+											<p>نوتلا / موز  یا توت فرنگی / بستنی / </p>
+										</div>
+									</div>
+								</div>										
+						<div class="modal fade" id="exampleModal75"  aria-labelledby="exampleModal75Label" aria-hidden="true">
+							<div class="modal-dialog">
+							<div class="modal-content">								
+								<div class="modal-body">
+									<img class="flex-shrink-0 img-fluid rounded"  src="images/vafell.jfif">
+								وافل ساده / 110000 
+								</div>
+								<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+								</div>
+							</div>
+							</div>
+						</div>
+								
+								<div class="pricing-entry d-flex ftco-animate" >
+									<div class="img" style="background-image: url(images/korosan.jfif);"></div>
+									<div class="desc pl-3">
+										<span> 110000 </span>
+										<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal76">
+											<i style="font-size:24px" class="fa">&#xf0f4;</i>
+										</button>
+										<div class="d-flex text align-items-center">	        				
+											<span class=""> کروسان    </span>
+										</div>
+										<div class="d-block">
+											<p>  شکلات / موز یا توت فرنگی</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="modal fade" id="exampleModal76"  aria-labelledby="exampleModal76Label" aria-hidden="true">
+								<div class="modal-dialog">
+								<div class="modal-content">									
+									<div class="modal-body">
+										<img class="flex-shrink-0 img-fluid rounded"  src="images/korosan.jfif">
+									کروسان/ 110000 
+									</div>
+									<div class="modal-footer">
+									<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+									</div>
+								</div>
+								</div>
+							</div>					
+							<div class="col-md-6 mb-5 pb-3">
+								<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> دسر</h3>
+								<div class="pricing-entry d-flex ftco-animate">
+							</div>
+						</section>
+
+
+						<section id="pish-ghaza" >
+							<div class="ftco-section" >
+							<div class="container" >
+							<div class="row">
+								<div class="col-md-6 mb-5 pb-3" >
+									<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;">پیش غذا</h3>
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/sezaargg.jpg);"></div>
+										<div class="desc pl-3">
+											<span> 255000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal77">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">سزار گریل</span>
+											</div>
+											<div class="d-block">
+												<p>سینه مرغ اضافه &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  50+</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal77"  aria-labelledby="exampleModal77Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">
+											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/sezaargg.jpg">
+												255000 / سزار گریل
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/saladvijhe.jpg);"></div>
+										<div class="desc pl-3">
+											<span> 245000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal78">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> سالاد اسپشیال داما   </span>
+											</div>
+											<div class="d-block">
+												<p>(/پارمسان/کاهو/سینه مرغ/پنیر /زیتون/بادام زمینی/بیکن/ژامبون گوشت)</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal78"  aria-labelledby="exampleModal78Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">
+											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/saladvijhe.jpg">
+												245000 / سالاد اسپشیال داما 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+									
+									<div class="pricing-entry d-flex ftco-animate" >
+										<div class="img" style="background-image: url(images/nanesir.jpg);"></div>
+										<div class="desc pl-3">
+											<span> 190000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal79">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> نان سیر     </span>
+											</div>
+											<div class="d-block">
+												<p>...</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal79"  aria-labelledby="exampleModal79Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">										
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/nanesir.jpg">
+												190000 / نان سیر 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+									
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/sibvijhe.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 120000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal80">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">سیب زمینی تنوری    </span>
+											</div>
+											<div class="d-block">
+												<p>...</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal80"  aria-labelledby="exampleModal80Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/sibvijhe.jfif">
+												120000 / سیب زمینی تنوری 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/sibvijhe.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 170000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal81">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> سیب  مکزیکی    </span>
+											</div>
+											<div class="d-block">
+												<p>گوشت چرخ کرده/ سوسیس/ سس سالسا/ هالوپینو</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal81"  aria-labelledby="exampleModal81Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/sibvijhe.jfif">
+												170000 / سیب  مکزیکی 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/sibgharch.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 145000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal82">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">سیب  قارچ    </span>
+											</div>
+											<div class="d-block">
+												<p>سیب زمینی تنوری/ سس آلفردو</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal82"  aria-labelledby="exampleModal82Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/sibgharch.jfif">
+												145000 / سیب  قارچ 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/sibbeiken.webp);"></div>
+										<div class="desc pl-3">
+											<span> 155000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal83">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">سیب  بیکن و گودا    </span>
+											</div>
+											<div class="d-block">
+												<p>سیب زمینی تنوری / بیکن / پنیر گودا</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal83"  aria-labelledby="exampleModal83Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/sibbeiken.webp">
+												155000 / سیب  بیکن و گودا 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/sibbeiken.webp);"></div>
+										<div class="desc pl-3">
+											<span> 160000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal84">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">  ناچوز    </span>
+											</div>
+											<div class="d-block">
+												<p> تورتیلا / سس سالسا / آب جو </p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal84"  aria-labelledby="exampleModal84Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/sibbeiken.webp">
+												160000 / ناچوز  
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-md-6 mb-5 pb-3">
+									<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> صبحانه</h3>
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/omletmash.jpg);"></div>
+										<div class="desc pl-3">
+											<span> 110000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal85">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">  املت مشتی    </span>
+											</div>
+											<div class="d-block">
+												<p>  3عدد تخم مرغ / رب / پیاز / لیمو / سیزی / خیار شور</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal85"  aria-labelledby="exampleModal85Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/omletmash.jpg">
+											املت مشتی / 110000
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/simittokhme.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 150000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal86">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> سیمیت تخم مرغ و بیکن   </span>
+											</div>
+											<div class="d-block">
+												<p> بیکن / گوجه  / پنیر گودا / زیتون  </p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal86"  aria-labelledby="exampleModal86Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/simittokhme.jfif">
+												150000 / سیمیت تخم مرغ و بیکن   
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/simitpanir.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 120000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal87">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> سیمیت پنیر خیار گوجه ریحان   </span>
+											</div>
+											<div class="d-block">
+												<p> ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal87"  aria-labelledby="exampleModal87Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">										
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/simitpanir.jfif">
+												120000 / سیمیت پنیر خیار گوجه ریحان   
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/korosan.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 140000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal88">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> کروسان کره بادام زمینی / موز / عسل  </span>
+											</div>
+											<div class="d-block">
+												<p> ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal88"  aria-labelledby="exampleModal88Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/korosan.jfif">
+												140000 /کروسان کره بادام زمینی/موز/عسل   
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/korosanbeik.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 140000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal89">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> کروسان  بیکن و گودا   </span>
+											</div>
+											<div class="d-block">
+												<p> ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal89"  aria-labelledby="exampleModal89Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/korosanbeik.jfif">
+												140000 / کروسان  بیکن و گودا    
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/farangii.PNG);"></div>
+										<div class="desc pl-3">
+											<span> 215000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal90">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">صبحانه فرنگی  </span>
+											</div>
+											<div class="d-block">
+												<p>نیمرو / بیکن / هات داگ / لوبیا / قارچ / گوجه / نان تست</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal90"  aria-labelledby="exampleModal90Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">										
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/farangii.PNG">
+												215000 / صبحانه فرنگی    
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/sobhoneiran.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 200000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal91">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> صبحانه سنتی  </span>
+											</div>
+											<div class="d-block">
+												<p> نیمرو یا املت / پنیر / پنیر / خیار و گوجه / کره / عسل / خامه / نان تست</p>
+											</div>
+										</div>
+									</div>									
+									<div class="modal fade" id="exampleModal91"  aria-labelledby="exampleModal91Label" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/sobhoneiran.jfif">
+												200000 / صبحانه سنتی    
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/vafell.jfif);"></div>
+										<div class="desc pl-3">
+											<span> 110000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal92">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class=""> وافل ساده </span>
+											</div>
+											<div class="d-block">
+												<p> نوتلا / موز یا توت فرنگی / بستنی</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal92"  aria-labelledby="exampleModal91Labe2" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/vafell.jfif">
+												110000 / وافل ساده    
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="pricing-entry d-flex ftco-animate">
+										<div class="img" style="background-image: url(images/boghalamo.jpeg);"></div>
+										<div class="desc pl-3">
+											<span> 130000 </span>
+											<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal93">
+												<i style="font-size:24px" class="fa">&#xf0f4;</i>
+											</button>
+											<div class="d-flex text align-items-center">	        				
+												<span class="">تست بوقلمون گودا</span>
+											</div>
+											<div class="d-block">
+												<p> ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="modal fade" id="exampleModal93"  aria-labelledby="exampleModal93Labe2" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/boghalamo.jpeg">
+											<p>130000/تست بوقلمون گودا  </p> 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+								</div>
+							</section>
+
+
+
+							<section id="pizaa" >
+								<div class="ftco-section" >
+								<div class="container" >
+								<div class="row">
+									<div class="col-md-6 mb-5 pb-3" >
+										<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;">غذای اصلی / پیتزا </h3>
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/peperoni.PNG);"></div>
+											<div class="desc pl-3">
+												<span> 265000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal95">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">سالامی </span>
+												</div>
+												<div class="d-block">
+													<p> سس گوجه / سالامی / پنیر موتزارلا / ریحان / قارچ</p>
+												</div>
+											</div>
+										</div>										
+										<div class="modal fade" id="exampleModal95"  aria-labelledby="exampleModal95Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/peperoni.PNG">
+													265000 / سالامی   
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/peperoni.PNG);"></div>
+											<div class="desc pl-3">
+												<span> 250000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal96">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class=""> پپرونی  </span>
+												</div>
+												<div class="d-block">
+													<p>  سس گوجه / پپرونی دودی / پنیر موتزارلا / هالوپینو / ذرت</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal96"  aria-labelledby="exampleModal96Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/peperoni.PNG">
+												پپرونی / 250000   
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+										
+										<div class="pricing-entry d-flex ftco-animate" >
+											<div class="img" style="background-image: url(images/pizamorgh.jfif);"></div>
+											<div class="desc pl-3">
+												<span> 285000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal97">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class=""> مرغ و اسفناج    </span>
+												</div>
+												<div class="d-block">
+													<p>سس خامه / اسفناج / مرغ / پنیر موتزارلا / قارچ / زیتون</p>
+												</div>
+											</div>
+										</div>										
+										<div class="modal fade" id="exampleModal97"  aria-labelledby="exampleModal97Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/pizamorgh.jfif">
+											     مرغ و اسفناج / 285000  
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+										
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/pizavijhe.PNG);"></div>
+											<div class="desc pl-3">
+												<span> 255000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal98">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">  کاپری    </span>
+												</div>
+												<div class="d-block">
+													<p>سس گوجه / ژامبون گوشت و مرغ / هات داگ مجاری / پنیر موتزارلا / زیتون/p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal98"  aria-labelledby="exampleModal98Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/pizavijhe.PNG">
+													255000 / کاپری	
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/pizapesto.jpg);"></div>
+											<div class="desc pl-3">
+												<span> 275000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal99">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">   چیکن ( آلفردو / پستو)   </span>
+												</div>
+												<div class="d-block">
+													<p> سس آلفردو یا پستو / مرغ طعم دار شده/ پنیر موتزارلا / فلفل دلمه ای / زیتون / قارچ</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal99"  aria-labelledby="exampleModal99Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/pizapesto.jpg">
+													چیکن ( آلفردو / پستو) / 275000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/pizavijhe.PNG);"></div>
+											<div class="desc pl-3">
+												<span> 290000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal100">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">  بیکن و خامه</span>  
+												</div>
+												<div class="d-block">
+													<p> سس خامه / بیکن / پنیر موتزارلا / پنیر گودا / پنیر پارمسان / قارچ</p>
+												</div>
+											</div>
+										</div>
+
+										<div class="modal fade" id="exampleModal100"  aria-labelledby="exampleModal100Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/pizavijhe.PNG">
+													بیکن و خامه / 290000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/pizasir.jfif);"></div>
+											<div class="desc pl-3">
+												<span> 295000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal101">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class=""> سیر و استیک</span> 
+												</div>
+												<div class="d-block">
+													<p> سس سیر / استیک گوساله / پنیر موتزارلا / قارچ / زیتون / فلفل دلمه ای </p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal101"  aria-labelledby="exampleModal101Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/pizasir.jfif">
+													سیر و استیک / 295000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/pizavijhe.PNG);"></div>
+											<div class="desc pl-3">
+												<span> 295000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal102">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">  گوشت سالسا   </span>
+												</div>
+												<div class="d-block">
+													<p>  گوشت چرخ کرده / سوسیس / پنیر موتزارلا / قارچ / فلفل دلمه ای / زیتون/ سس سالسا </p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal102"  aria-labelledby="exampleModal102Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/pizavijhe.PNG">
+													گوشت سالسا / 295000
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/sabzii.jpg);"></div>
+											<div class="desc pl-3">
+												<span> 230000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal103">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class=""> سبزیجات  </span>
+												</div>
+												<div class="d-block">
+													<p>  سس پستو / گوجه / پنیر موتزارلا / قارچ / ذرت / زیتون / فلفل دلمه ای</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal103"  aria-labelledby="exampleModal103Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/sabzii.jpg">
+													سبزیجات  / 230000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/notelafando.jpg);"></div>
+											<div class="desc pl-3">
+												<span> 220000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal104">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">  نوتلا و فندق  </span>
+												</div>
+												<div class="d-block">
+													<p> نوتلا / فندق / توت فرنگی یا موز</p>
+												</div>
+											</div>
+										</div>
+									</div>									
+									<div class="modal fade" id="exampleModal104"  aria-labelledby="exampleModal104Labe2" aria-hidden="true">
+										<div class="modal-dialog">
+										<div class="modal-content">											
+											<div class="modal-body">
+												<img class="flex-shrink-0 img-fluid rounded"  src="images/notelafando.jpg">
+												نوتلا و فندق / 220000 
+											</div>
+											<div class="modal-footer">
+											<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+											</div>
+										</div>
+										</div>
+									</div>
+
+									<div class="col-md-6 mb-5 pb-3">
+										<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> غذای اصلی / ساندویچ</h3>
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/shaverg.jfif);"></div>
+											<div class="desc pl-3">
+												<span> 220000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal105">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">  شاورما گوشت   </span>
+												</div>
+												<div class="d-block">
+													<p>  نان پیتا / گوشت چرخ کرده / پیاز و جعفری / قارچ / خیار شور / گوجه / ادویه عربی</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal105"  aria-labelledby="exampleModal105Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/shaverg.jfif">
+													 شاورما گوشت / 220000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/shamorgh.jfif);"></div>
+											<div class="desc pl-3">
+												<span> 200000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal106">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class=""> شاورمای مرغ   </span>
+												</div>
+												<div class="d-block">
+													<p>    نان پیتا / مرغ طعم دار شده / پیاز و جعفری / قارچ / خیار شور / سیر / روغن زیتون  </p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal106"  aria-labelledby="exampleModal106Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/shamorgh.jfif">
+													شاورما مرغ / 200000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/rostbif.jfif);"></div>
+											<div class="desc pl-3">
+												<span> 235000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal107">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">  رست بیف   </span>
+												</div>
+												<div class="d-block">
+													<p> نان چاپاتا / گوشت رست بیف / پیاز / خیار شور / سس باربیکیو</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal107"  aria-labelledby="exampleModal107Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/rostbif.jfif">
+													رست بیف / 235000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/shamorgh.jfif);"></div>
+											<div class="desc pl-3">
+												<span> 195000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal108">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class=""> چیکن آلفردو / پستو  </span>
+												</div>
+												<div class="d-block">
+													<p> نان چاتاپا / مرغ طعم دار شده / سس آلفردو پستو / کاهو فرانسوی / گودا</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal108"  aria-labelledby="exampleModal108Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/shamorgh.jfif">
+													چیکن آلفردو / پستو / 195000 
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/boghalamo.jpeg);"></div>
+											<div class="desc pl-3">
+												<span> 195000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal109">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class="">بوقلمون  </span>
+												</div>
+												<div class="d-block">
+													<p> سس خیار شور/ نان چاتاپا / یوقلمون 98% / کاهو فرانسوی / گوجه / پنیر گودا</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal109"  aria-labelledby="exampleModal109Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">											
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/boghalamo.jpeg">
+													بوقلمون/ 195000
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+										<div class="pricing-entry d-flex ftco-animate">
+											<div class="img" style="background-image: url(images/boghalamo.jpeg);"></div>
+											<div class="desc pl-3">
+												<span> 180000 </span>
+												<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal150">
+													<i style="font-size:24px" class="fa">&#xf0f4;</i>
+												</button>
+												<div class="d-flex text align-items-center">	        				
+													<span class=""> چیکن گریل  </span>
+												</div>
+												<div class="d-block">
+													<p> نان چاپاتا / سینه مرغ طعم دار شده / سس سیر / کاهو فرانسوی / گوجه</p>
+												</div>
+											</div>
+										</div>
+										<div class="modal fade" id="exampleModal150"  aria-labelledby="exampleModal150Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/boghalamo.jpeg">
+													چیکن گریل / 180000
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>									
+									</div>
+								</section>
+
+	
+								<section id="berger" >
+									<div class="ftco-section" >							
+									<div class="container" >
+									<div class="row">
+										<div class="col-md-6 mb-5 pb-3" >
+											<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> غذای اصلی / برگر</h3>														
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/burger-3.jpg);"></div>								
+												<div class="desc pl-3">
+													<span> 210000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal110">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> کلاسیک  </span>
+													</div>
+													<div class="d-block">
+														<p> 150 گرم گوشت گوساله / پیاز و جعفری / پنیر گودا / رست بیف</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal110"  aria-labelledby="exampleModal110Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/burger-3.jpg">
+														کلاسیک / 210000 
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+								
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/burger-2.jpg);"></div>								
+												<div class="desc pl-3">
+													<span> 220000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal200">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> باربیکیو  </span>
+													</div>
+													<div class="d-block">
+														<p>150 گرم گوشت گوساله / قارچ و پیاز کاراملی / پنیر گودا / سیب زمینی</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal200"  aria-labelledby="exampleModal200Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/burger-2.jpg">
+														باربیکیو / 220000 
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+											
+											<div class="pricing-entry d-flex ftco-animate" >
+												<div class="img" style="background-image: url(images/burger-1.jpg);"></div>
+												<div class="desc pl-3">
+													<span> 225000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal111">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> ماشروم برگر    </span>
+													</div>
+													<div class="d-block">
+														<p>150 گرم گوشت گوساله / سس قارچ / کاهو فرانسوس / خیار شور / گوجه / سیب زمینی</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal111"  aria-labelledby="exampleModal111Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/burger-1.jpg">
+														ماشروم برگر / 225000
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+											
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/berger.PNG);"></div>
+												<div class="desc pl-3">
+													<span> 235000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal112">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class="">  فرانسوی    </span>
+													</div>
+													<div class="d-block">
+														<p>150 گرم گوشت گوساله / بیکن / پنیر گودا / کاهو فرانسوس / گوجه / خیار شور / سیب زمینی</p>
+													</div>
+												</div>
+											</div>
+
+
+											<div class="modal fade" id="exampleModal112"  aria-labelledby="exampleModal112Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/berger.PNG">
+														فرانسوی / 235000 
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+								
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/zingerbb.jpg);"></div>
+												<div class="desc pl-3">
+													<span> 220000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal113">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class="">   دبل زینگر   </span>
+													</div>
+													<div class="d-block">
+														<p> مرغ سوخاری / پنیر گودا / کاهو فرانسوس / گوجه / خیار شوور / سس چیلی/ سیب زمینی</p>
+													</div>
+												</div>
+											</div>	
+										</div>
+										<div class="modal fade" id="exampleModal113"  aria-labelledby="exampleModal113Labe2" aria-hidden="true">
+											<div class="modal-dialog">
+											<div class="modal-content">												
+												<div class="modal-body">
+													<img class="flex-shrink-0 img-fluid rounded"  src="images/zingerbb.jpg">
+													دبل زینگر / 220000
+												</div>
+												<div class="modal-footer">
+												<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+												</div>
+											</div>
+											</div>
+										</div>
+
+								
+										<div class="col-md-6 mb-5 pb-3">
+											<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> غذای اصلی / پاستا</h3>
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/pastaalfere.jpg);"></div>
+												<div class="desc pl-3">
+													<span> 240000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal205">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> آلفردو چیکن   </span>
+													</div>
+													<div class="d-block">
+														<p>  ...</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal205"  aria-labelledby="exampleModal205Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/pastaalfere.jpg">
+														آلفردو چیکن / 240000 
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+								
+								
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/pastaalfere.jpg);"></div>
+												<div class="desc pl-3">
+													<span> 260000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal115">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> آلفردو بیف    </span>
+													</div>
+													<div class="d-block">
+														<p>... </p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal115"  aria-labelledby="exampleModal115Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/pastaalfere.jpg">
+														آلفردو بیف / 260000 
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+								
+								
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/pastaalfere.jpg);"></div>
+												<div class="desc pl-3">
+													<span> 250000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal116">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> مرغ و اسفناج  </span>
+													</div>
+													<div class="d-block">
+														<p> ...</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal116"  aria-labelledby="exampleModal116Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">												
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/pastaalfere.jpg">
+														مرغ و اسفناج / 250000 
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+								
+								
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/pastaalfere.jpg);"></div>
+												<div class="desc pl-3">
+													<span> 250000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal117">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> چیکن پستو </span>
+													</div>
+													<div class="d-block">
+														<p> ...</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal117"  aria-labelledby="exampleModal117Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/pastaalfere.jpg">
+														چیکن پستو / 250000
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+								
+											<div class="pricing-entry d-flex ftco-animate">
+												<div class="img" style="background-image: url(images/blonz.jfif);"></div>
+												<div class="desc pl-3">
+													<span> 260000 </span>
+													<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal118">
+														<i style="font-size:24px" class="fa">&#xf0f4;</i>
+													</button>
+													<div class="d-flex text align-items-center">	        				
+														<span class=""> بلونز </span>
+													</div>
+													<div class="d-block">
+														<p> گوشت چرخ کرده / سس گوجه / قارچ / روغن زیتون</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal fade" id="exampleModal118"  aria-labelledby="exampleModal118Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/blonz.jfif">
+														بلونز / 260000 
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+										</div>
+									</section>
+		
+
+									<section id="boshghab" >
+										<div class="ftco-section" >									
+										<div class="container" >
+										<div class="row">
+											<div class="col-md-6 mb-5 pb-3" >
+												<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> غذای اصلی / بشقاب</h3>																
+												<div class="pricing-entry d-flex ftco-animate">
+													<div class="img" style="background-image: url(images/sokhari.PNG);"></div>									
+													<div class="desc pl-3">
+														<span> 260000 </span>
+														<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal120">
+															<i style="font-size:24px" class="fa">&#xf0f4;</i>
+														</button>
+														<div class="d-flex text align-items-center">	        				
+															<span class=""> سوخاری</span>
+														</div>
+														<div class="d-block">
+															<p> شنیسل کامل مرغ / سیب زمینی تنوری / قارچ سوخاری / سالاد / نان تست</p>
+														</div>
+													</div>
+												</div>
+
+
+												<div class="modal fade" id="exampleModal120"  aria-labelledby="exampleModal120Labe2" aria-hidden="true">
+													<div class="modal-dialog">
+													<div class="modal-content">													
+														<div class="modal-body">
+															<img class="flex-shrink-0 img-fluid rounded"  src="images/sokhari.PNG">
+															سوخاری / 260000 
+														</div>
+														<div class="modal-footer">
+														<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+														</div>
+													</div>
+													</div>
+												</div>
+									
+												<div class="pricing-entry d-flex ftco-animate">
+													<div class="img" style="background-image: url(images/rejhim.PNG);"></div>									
+													<div class="desc pl-3">
+														<span> 250000 </span>
+														<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal121">
+															<i style="font-size:24px" class="fa">&#xf0f4;</i>
+														</button>
+														<div class="d-flex text align-items-center">	        				
+															<span class="">رژیمی  </span>
+														</div>
+														<div class="d-block">
+															<p>  سینه کامل مرغ گریل شده / سیب زمینی تنوری / قارچ تنوری / سالاد</p>
+														</div>
+													</div>
+												</div>
+												<div class="modal fade" id="exampleModal121"  aria-labelledby="exampleModal121Labe2" aria-hidden="true">
+													<div class="modal-dialog">
+													<div class="modal-content">														
+														<div class="modal-body">
+															<img class="flex-shrink-0 img-fluid rounded"  src="images/rejhim.PNG">
+															رژیمی / 250000  
+														</div>
+														<div class="modal-footer">
+														<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+														</div>
+													</div>
+													</div>
+												</div>
+												
+												<div class="pricing-entry d-flex ftco-animate" >
+													<div class="img" style="background-image: url(images/sinimazeh.PNG);"></div>
+													<div class="desc pl-3">
+														<span> 230000 </span>
+														<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal122">
+															<i style="font-size:24px" class="fa">&#xf0f4;</i>
+														</button>
+														<div class="d-flex text align-items-center">	        				
+															<span class="">مزه     </span>
+														</div>
+														<div class="d-block">
+															<p>کتف و بال طعم دار / ژامبون گوشت و مرغ / مرغ پنیری / قارچ / زیتون / گوجه گیلاسی</p>
+														</div>
+													</div>
+												</div>
+												<div class="modal fade" id="exampleModal122"  aria-labelledby="exampleModal122Labe2" aria-hidden="true">
+													<div class="modal-dialog">
+													<div class="modal-content">														
+														<div class="modal-body">
+															<img class="flex-shrink-0 img-fluid rounded"  src="images/sinimazeh.PNG">
+															مزه / 230000 
+														</div>
+														<div class="modal-footer">
+														<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+														</div>
+													</div>
+													</div>
+												</div>
+												
+												<div class="pricing-entry d-flex ftco-animate">
+													<div class="img" style="background-image: url(images/mivesabzi.jfif);"></div>
+													<div class="desc pl-3">
+														<span> 220000 </span>
+														<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal123">
+															<i style="font-size:24px" class="fa">&#xf0f4;</i>
+														</button>
+														<div class="d-flex text align-items-center">	        				
+															<span class="">   میوه و سبزیجات   </span>
+														</div>
+														<div class="d-block">
+															<p>...</p>
+														</div>
+													</div>
+												</div>
+											</div>											
+											<div class="modal fade" id="exampleModal123"  aria-labelledby="exampleModal123Labe2" aria-hidden="true">
+												<div class="modal-dialog">
+												<div class="modal-content">													
+													<div class="modal-body">
+														<img class="flex-shrink-0 img-fluid rounded"  src="images/mivesabzi.jfif">
+														میوه و سبزیجات  / 220000
+													</div>
+													<div class="modal-footer">
+													<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+													</div>
+												</div>
+												</div>
+											</div>
+
+									
+											<div class="col-md-6 mb-5 pb-3">
+												<h3 class="mb-5 heading-pricing ftco-animate" style="text-align: center; font-family: dama;"> غذای اصلی / استرامبولی</h3>
+												<div class="pricing-entry d-flex ftco-animate">
+													<div class="img" style="background-image: url(images/estramboli.PNG);"></div>
+													<div class="desc pl-3">
+														<span> 240000 </span>
+														<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal124">
+															<i style="font-size:24px" class="fa">&#xf0f4;</i>
+														</button>
+														<div class="d-flex text align-items-center">	        				
+															<span class="">سوپریم   </span>
+														</div>
+														<div class="d-block">
+															<p>  سس گوجه / هات مجاری / ژامبون گوشت و مرغ / پنیر موتزارلا / قارچ</p>
+														</div>
+													</div>
+												</div>
+												<div class="modal fade" id="exampleModal124"  aria-labelledby="exampleModal124Labe2" aria-hidden="true">
+													<div class="modal-dialog">
+													<div class="modal-content">														
+														<div class="modal-body">
+															<img class="flex-shrink-0 img-fluid rounded"  src="images/estramboli.PNG">
+															240000 / سوپریم 
+														</div>
+														<div class="modal-footer">
+														<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+														</div>
+													</div>
+													</div>
+												</div>
+									
+									
+												<div class="pricing-entry d-flex ftco-animate">
+													<div class="img" style="background-image: url(images/estramboli.PNG);"></div>
+													<div class="desc pl-3">
+														<span> 270000 </span>
+														<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal125">
+															<i style="font-size:24px" class="fa">&#xf0f4;</i>
+														</button>
+														<div class="d-flex text align-items-center">	        				
+															<span class=""> رست بیف   </span>
+														</div>
+														<div class="d-block">
+															<p>    گوشت طعم دار شده / سس آلفردو  پنیر موتزارلا / زیتون / قارچ  </p>
+														</div>
+													</div>
+												</div>
+												<div class="modal fade" id="exampleModal125"  aria-labelledby="exampleModal125Labe2" aria-hidden="true">
+													<div class="modal-dialog">
+													<div class="modal-content">														
+														<div class="modal-body">
+															<img class="flex-shrink-0 img-fluid rounded"  src="images/estramboli.PNG">
+															رست بیف  / 270000 
+														</div>
+														<div class="modal-footer">
+														<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+														</div>
+													</div>
+													</div>
+												</div>
+									
+									
+												<div class="pricing-entry d-flex ftco-animate">
+													<div class="img" style="background-image: url(images/estramboli.PNG);"></div>
+													<div class="desc pl-3">
+														<span> 255000 </span>
+														<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal126">
+															<i style="font-size:24px" class="fa">&#xf0f4;</i>
+														</button>
+														<div class="d-flex text align-items-center">	        				
+															<span class="">چیکن چیلی   </span>
+														</div>
+														<div class="d-block">
+															<p> مرغ طعم دار شده / سس سوییت چیلی / پنیر موتزارلا / قارچ / هالوپینو</p>
+														</div>
+													</div>
+												</div>	
+												<div class="modal fade" id="exampleModal126"  aria-labelledby="exampleModal126Labe2" aria-hidden="true">
+													<div class="modal-dialog">
+													<div class="modal-content">														
+														<div class="modal-body">
+															<img class="flex-shrink-0 img-fluid rounded"  src="images/estramboli.PNG">
+															255000 / چیکن چیلی 
+														</div>
+														<div class="modal-footer">
+														<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>	  
+														</div>
+													</div>
+													</div>
+												</div>
+											</div>
+										</section>
+
+		
+    <footer class="ftco-footer ftco-section img" >    	
+      <div class="container">
+        <div class="row mb-3">
+          <div class="col-lg-4 col-md-6 mb-3 mb-md-3">
+            <div class="ftco-footer-widget mb-4" style="text-align: center;">
+              <h2 class="ftco-heading-2" style="font-family: dama;">درباره ما</h2>
+              <p>می‌خواهیم هر فنجان قهوه، لبخندی بر لب‌های شما بنشاند.تلاش می‌کنیم تا بهترین تجربه را برای شما رقم بزنیم.</p>
+              <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
+                <li class="ftco-animate"><a href="https://www.instagram.com/damaacafe?igsh=azE1YThtdHU2NW54&utm_source=qr"><span class="icon-instagram"></span></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-3 mb-md-3">
+            <div class="ftco-footer-widget mb-4">           
+              <div class="block-21 mb-4 d-flex">
+                <img src="images/gavazn.png" style="width: 400px; height: 400px; text-align: center;">  
+              </div> 
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-3 mb-md-3">
+            <div class="ftco-footer-widget mb-4"style="text-align: center;" >
+            	<h2 class="ftco-heading-2" style="font-family: dama;">ارتباط با ما</h2>
+            	<div class="block-23 mb-3">	              
+					<p>پردیس / بلوار ملاصدرا / بلوار ابن سینا </p><p> رو به روی پارک شهریار / مجتمع قائم / طبقه اول </p>
+	                <span class="icon icon-phone" > 021_76290018 </span>                	              
+	            </div>
+            </div> 
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <p>
+   			<i class="icon-heart" aria-hidden="true"> Design  by :</i> <a href="https://sourizand.com" target="_blank">souri.zand</a>
+  			</p>
+          </div>
+		</div>
+      </div>
+	</div>
+	</div>
+    </footer>
+
+	<!-- اسکریپت‌های کتابخانه‌های ضروری -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/jquery-migrate-3.0.1.min.js" defer></script>
+<script src="js/jquery.easing.1.3.js" defer></script>
+<script src="js/jquery.waypoints.min.js" defer></script>
+<script src="js/jquery.stellar.min.js" defer></script>
+<script src="js/owl.carousel.min.js" defer></script>
+<script src="js/jquery.magnific-popup.min.js" defer></script>
+<script src="js/aos.js" defer></script>
+<script src="js/jquery.animateNumber.min.js" defer></script>
+<script src="js/bootstrap-datepicker.js" defer></script>
+<script src="js/jquery.timepicker.min.js" defer></script>
+<script src="js/scrollax.min.js" defer></script>
+
+<!-- اسکریپت‌های سفارشی -->
+<script>
+    // مدیریت نصب PWA
+    const divInstall = document.getElementById("installContainer");
+    const butInstall = document.getElementById("butInstall");
+    
+    window.addEventListener('beforeinstallprompt', (event) => {
+        event.preventDefault();
+        console.log('👍', 'beforeinstallprompt', event);
+        window.deferredPrompt = event;
+    });
+
+    butInstall.addEventListener('click', async () => {
+        console.log('👍', 'butInstall-clicked');
+        const promptEvent = window.deferredPrompt;
+        if (!promptEvent) return;
+        promptEvent.prompt();
+        const result = await promptEvent.userChoice;
+        console.log('👍', 'userChoice', result);
+        window.deferredPrompt = null;
+        divInstall.classList.toggle('hidden', true);
+    });
+
+    window.addEventListener('appinstalled', (event) => {
+        console.log('👍', 'appinstalled', event);
+        window.deferredPrompt = null;
+    });
+</script>
+
+<script>
+    // ارسال فرم نظرات
+    $(document).ready(function() {
+        $('#commentForm').on('submit', function(e) {
+            e.preventDefault(); 
+            var name = $('#name').val();
+            var comment = $('#comment').val();
+            $.ajax({
+                url: 'save_comment.php',
+                type: 'POST',
+                data: {name: name, comment: comment},
+                success: function(response) {
+                    alert('نظر شما با موفقیت ثبت شد!');
+                    $('#staticBackdrop').modal('hide');
+                },
+                error: function() {
+                    alert('خطا در ارسال نظر!');
+                }
+            });
+        });
+    });
+</script>
+
+<!-- فایل اسکریپت اصلی -->
+<script src="js/main.js" defer></script>
+
+</body>
+</html>

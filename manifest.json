@@ -1,0 +1,21 @@
+{
+    "name": " damaacafe ",
+    "short_name": " damaacafe ",
+    "start_url": "https://damaacafe.com/menu.html",
+    "display": "standalone",
+    "description": "Dama Coffee Shop",
+    "orientation": "portrait",
+    "background_color": "#000",
+    "theme_color": "#c49b63",
+    "scope": "https://damaacafe.com/menu.html",
+    "icons": [
+       
+        {
+          "src": "https://damaacafe.com/icon.png",
+          "sizes": "144x144",
+          "type": "image/png"
+        }
+      ],
+      "splash_pages": null 
+
+}
